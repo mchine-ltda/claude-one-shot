@@ -35,7 +35,7 @@ Captions don't have to carry every word. Leave out words, or whole sentences, by
 captions: ['*disappear*', 'a *door*', {text: '*nothing*', at: 12.5}],
 ```
 
-Lines go in spoken order. If a phrase is said more than once, `at` tells it to look from that second on. Caption everything when people will watch muted and need every word to follow; caption only the words that land when the picture already tells the story.
+Lines go in spoken order. If a phrase is said more than once, `at` tells it to look from that second on. How to choose is in [directing.md](directing.md).
 
 ## Time
 

@@ -82,7 +82,7 @@ node ~/.claude/skills/one-shot/engine/cli.mjs finish
 
 - **An engine**, where a film is one function of time. Every frame is the average of 16 or more moments inside the shutter, which gives real motion blur, depth of field and soft shadows.
 - **Portals**, so the camera can fly through a surface into another world without a cut.
-- **Captions** that rise in on the spoken word, from word timings. Show every word, or only the ones that matter.
+- **Captions** that rise in on the spoken word, from word timings. Claude judges whether your film needs the whole script or only key moments, and you can overrule it, even after it's finished.
 - **A sound toolkit** that writes music and effects from code, ducks them under a voice, and sets the level for social platforms.
 - **A checker** that finds anything that looks like a cut, tests the loop, and measures loudness.
 - **A directing guide**: finding the chain, filling the frame, holding attention honestly, writing the script.

@@ -66,6 +66,23 @@ The starter film is sparse on purpose, so its code is easy to read. Don't take i
 - Nouns you can show. "A phone becomes a door" is a shot list. "Unlock new possibilities" is not.
 - One call to action, near the end, said once. Then the loop.
 
+## Whole script or key moments?
+
+Decide this for each film; don't default to either. Watch the chain with the sound off in your head and ask: **would someone still follow it?**
+
+| Caption the whole script when | Caption key moments when |
+|---|---|
+| The words carry the meaning: an argument, steps, facts, a story | The picture carries it, and words would only repeat what is seen |
+| It is for a feed where many people watch muted | It will be watched with sound: a website, a screening, an event |
+| Accent, speed or technical terms make the voice hard to follow | The voice is sparse, or there isn't one |
+| The audience may need every word: access, a second language | The frame is busy and full captions would fight it |
+
+If the two sides pull against each other, being understood wins: caption the whole script. You can also mix them, for example whole sentences for the hook and the call to action, and key words in between.
+
+Key moments are few and chosen: the hook, the turn, names and numbers, the strongest line, the call to action. Each one must make sense read alone, with no sound. "nothing" on its own is decoration; "nothing disappears" is a thought.
+
+Make the choice yourself and give the reason in one line. The person can overrule it at any time, including after the film is finished, and their choice wins. It applies to that film only, unless they say otherwise.
+
 ## The loop
 
 Make the final pose the opening pose: same camera, same light, same objects. The starter film does it by building the first object again one world further in. Other ways: pull back to find everything was inside the first object, or run time backwards to the start.

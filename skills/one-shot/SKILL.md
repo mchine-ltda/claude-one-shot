@@ -27,6 +27,7 @@ Read [references/directing.md](references/directing.md). Ask only what you can't
 - **The thread**: one small thing the eye can follow from first frame to last (a dot, a light, a line).
 - **The chain**: what becomes what, one line per link. Each link must fit the words spoken over it.
 - **The world**: what surrounds the subject in each link, near and far, and what keeps moving there.
+- **The captions**: whole script or key moments, your call, with the reason in one line (see "Whole script or key moments?" in the directing guide).
 - **The loop**: why the last frame is the first frame.
 - **The script**, if there is a voice, with the open question in the first three seconds.
 
@@ -41,7 +42,7 @@ whisper voice.mp3 --word_timestamps True --output_format json
 node SKILL/engine/cli.mjs words voice.json
 ```
 
-Read `words.json` against the script and fix misheard words. The words are the clock: anchor every change on screen to a word. Captions don't need to show all of them; agree with the person whether to caption everything or only the words that land.
+Read `words.json` against the script and fix misheard words. The words are the clock: anchor every change on screen to a word.
 
 ### 3. Build
 
@@ -77,6 +78,8 @@ node SKILL/engine/cli.mjs check
 Use one job on a computer with 8 GB of memory or less if it struggles. Long films take minutes, so run the final render in the background.
 
 ### 6. Hand over
+
+Say which caption style you chose and that it can be switched. If the person overrules it, before or after the film is finished, do it without arguing: change only `captions` in `film.js`, take stills of the new lines to check nothing important sits under them, then run `video`, `finish` and `check` again. The voice, sound and animation stay as they are.
 
 Give the person `out/film.mp4`, and say what you could not judge. You can measure sound but not hear it, so ask them to listen once with headphones.
 
