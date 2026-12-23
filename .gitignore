@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+__pycache__/
+skills/one-shot/template/out/
+skills/one-shot/template/audio/
