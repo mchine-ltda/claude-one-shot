@@ -26,6 +26,7 @@ Read [references/directing.md](references/directing.md). Ask only what you can't
 
 - **The thread**: one small thing the eye can follow from first frame to last (a dot, a light, a line).
 - **The chain**: what becomes what, one line per link. Each link must fit the words spoken over it.
+- **The world**: what surrounds the subject in each link, near and far, and what keeps moving there.
 - **The loop**: why the last frame is the first frame.
 - **The script**, if there is a voice, with the open question in the first three seconds.
 
@@ -40,7 +41,7 @@ whisper voice.mp3 --word_timestamps True --output_format json
 node SKILL/engine/cli.mjs words voice.json
 ```
 
-Read `words.json` against the script and fix misheard words. The words are the clock: anchor every change on screen to a word.
+Read `words.json` against the script and fix misheard words. The words are the clock: anchor every change on screen to a word. Captions don't need to show all of them; agree with the person whether to caption everything or only the words that land.
 
 ### 3. Build
 
@@ -48,7 +49,7 @@ Read `words.json` against the script and fix misheard words. The words are the c
 node SKILL/engine/cli.mjs new my-film
 ```
 
-This copies a finished 12-second film. Read its `film.js` first: it shows every technique in use. Then replace the world with your own. The API and recipes are in [references/engine.md](references/engine.md).
+This copies a finished 12-second film. Read its `film.js` first: it shows every technique in use. It is deliberately bare, so take its techniques and not its emptiness. Then replace the world with your own. The API and recipes are in [references/engine.md](references/engine.md).
 
 Build one link of the chain at a time and look at it before starting the next:
 
@@ -56,7 +57,7 @@ Build one link of the chain at a time and look at it before starting the next:
 node SKILL/engine/cli.mjs stills 0,0.8,1.6,2.4,3.2,4
 ```
 
-Open `out/stills.jpg` and look hard. Is the subject big enough? Can you tell what it is at phone size? Is anything cropped, black, blown out, or under the caption? Then take stills *between* the poses, because that is where the transformations are, and where they break.
+Open `out/stills.jpg` and look hard. Is the subject big enough? Is there something in front of it and behind it, or is it alone on an empty background? Can you tell what it is at phone size? Is anything cropped, black, blown out, or under the caption? Then take stills *between* the poses, because that is where the transformations are, and where they break.
 
 ### 4. Sound
 

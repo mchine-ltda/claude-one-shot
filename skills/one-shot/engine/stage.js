@@ -86,7 +86,7 @@ const canvas = document.createElement('canvas'); canvas.width = W; canvas.height
  * Register the film.
  *   duration   seconds            fps       default 30
  *   brand      {ink, paper, accent, handle}
- *   captions   ['light words *heavy words*', ...], timed by words.json
+ *   captions   ['light words *heavy words*', ...], timed by words.json. They may skip words
  *   samples    number or t => number. Looks per frame: 16 is normal, 28 for fast moves, 56 for violent ones
  *   look       t => ({bright, bloom, vignette})
  *   world      (t, jitter) => ({scene, portal, focus, aperture}). Pose everything, including `camera`.

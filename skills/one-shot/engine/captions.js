@@ -4,22 +4,34 @@ import {clamp, lerp, ease, ramp} from './time.js';
 const FONT = 'Film';
 const rgb = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
 
-/** lines: ['nothing is allowed to *disappear*', ...]; words: [{w, s, e}, ...] in the same order */
+const plain = s => s.toLowerCase().replace(/[‘’]/g, "'").replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
+
+/**
+ * lines: ['nothing is allowed to *disappear*', {text: '*disappear*', at: 12.5}, ...] in the order they are spoken.
+ * words: [{w, s, e}, ...], everything that is said.
+ * Captions may leave out any words, or whole sentences. Each line is timed by the closest run of matching
+ * words after the previous line. `at` skips ahead to a second, for when a phrase is said more than once.
+ */
 export function buildPages(lines, words) {
-  let i = 0;
+  let from = 0;
   const pages = lines.map(line => {
-    let heavy = false; const list = [];
-    for (const raw of line.trim().split(/\s+/)) {
+    const {text, at = 0} = typeof line === 'string' ? {text: line} : line, list = []; let heavy = false;
+    for (const raw of text.trim().split(/\s+/)) {
       if (raw.startsWith('*')) heavy = true;
-      const text = raw.replace(/\*/g, '');
-      const w = words[i++];
-      if (!w) throw new Error(`Captions have more words than words.json (stopped at "${text}")`);
-      list.push({text, s: w.s, e: w.e, heavy});
-      if (raw.endsWith('*')) heavy = false;
+      list.push({text: raw.replace(/\*/g, ''), heavy});
+      if (/\*[^\p{L}\p{N}]*$/u.test(raw)) heavy = false;
     }
+    const want = list.map(w => plain(w.text)); let best;
+    for (let i = from; i < words.length; i++) {
+      if (words[i].s < at || plain(words[i].w) !== want[0]) continue;
+      const hit = [i];
+      for (let k = i + 1; k < words.length && hit.length < want.length; k++) if (plain(words[k].w) === want[hit.length]) hit.push(k);
+      if (hit.length === want.length && (!best || hit.at(-1) - i < best.at(-1) - best[0])) best = hit;
+    }
+    if (!best) throw new Error(`Caption "${text}" is not spoken after ${(at || words[from]?.s || 0).toFixed(1)}s. Caption words must be in words.json, spelled the same and in the same order.`);
+    list.forEach((w, k) => { w.s = words[best[k]].s; w.e = words[best[k]].e; }); from = best.at(-1) + 1;
     return {start: list[0].s, last: list.at(-1).e, light: list.filter(w => !w.heavy), heavy: list.filter(w => w.heavy)};
   });
-  if (lines.length && i !== words.length) throw new Error(`Captions use ${i} words, words.json has ${words.length}. Every spoken word needs a caption.`);
   pages.forEach((p, k) => { p.end = Math.min(p.last + .6, pages[k + 1] ? pages[k + 1].start - .04 : Infinity); });
   return pages;
 }
@@ -47,9 +59,10 @@ function drawLine(c, ws, t, y, size, weight, color, out, tracking, W) {
 /** bright: 0 on a dark picture, 1 on a light one */
 export function drawCaptions(c, t, pages, {bright = 0, brand, W, H}) {
   const paper = rgb(brand.paper), ink = rgb(brand.ink), b = clamp(bright), color = paper.map((v, i) => Math.round(lerp(v, ink[i], b)));
-  if (pages.length) { // a soft floor so words stay readable over anything
+  const floor = Math.max(0, ...pages.map(p => ramp(t, p.start - .5, p.start) * (1 - ramp(t, p.end, p.end + .5))));
+  if (floor > .004) { // a soft floor so words stay readable, only while there are words
     const under = b > .5 ? paper : ink.map(v => v * .3), top = H * .59, g = c.createLinearGradient(0, top, 0, H);
-    for (let i = 0; i <= 8; i++) g.addColorStop(i / 8, `rgba(${under.map(Math.round)},${(.66 * ease.io(clamp(i / 8 * 2.4)) * Math.abs(1 - 2 * b)).toFixed(3)})`);
+    for (let i = 0; i <= 8; i++) g.addColorStop(i / 8, `rgba(${under.map(Math.round)},${(.66 * ease.io(clamp(i / 8 * 2.4)) * Math.abs(1 - 2 * b) * floor).toFixed(3)})`);
     c.fillStyle = g; c.fillRect(0, top, W, H - top);
   }
   for (const p of pages) {

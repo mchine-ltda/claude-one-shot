@@ -27,6 +27,16 @@ await film({
 
 `look(t)` returns `bright` (0 on dark scenes, 1 on light ones; captions change colour with it), and optionally `bloom` and `vignette`. `overlay(ctx, t)` draws 2D on top of everything.
 
+## Captions
+
+Captions don't have to carry every word. Leave out words, or whole sentences, by not writing them: each line finds its own timing in `words.json`, which always holds everything that is said.
+
+```js
+captions: ['*disappear*', 'a *door*', {text: '*nothing*', at: 12.5}],
+```
+
+Lines go in spoken order. If a phrase is said more than once, `at` tells it to look from that second on. Caption everything when people will watch muted and need every word to follow; caption only the words that land when the picture already tells the story.
+
 ## Time
 
 | | |
@@ -68,7 +78,7 @@ A camera on one `path` with few keys feels like a person holding it. Many keys f
 | Subject cropped | The frame is narrow: at 35° a 1-wide object needs about 3 units of distance |
 | Flicker | Something depends on the previous frame, or two surfaces share one plane |
 | A jump in `check` | A `visible` switch while the thing is still on screen. Shrink, sweep or merge it first |
-| Captions error | Every word in `words.json` needs a caption word, in order |
+| "Caption … is not spoken" | Spell it as in `words.json`, keep the spoken order, or check its `at` |
 | Reflection not matching the scene | A material with its own `envMap` needs its own `envMapRotation` |
 
 Pictures and models in the film folder load by path, for example `/logo.svg`. Only use ones the person has the right to use.

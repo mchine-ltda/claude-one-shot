@@ -32,6 +32,24 @@ Rules of thumb:
 - Follow a big move with a small one. A second of nearly nothing makes the next move large.
 - Contrast between worlds helps: dark then bright, vast then tight, solid then drawn.
 
+## Fill the frame
+
+One object in the middle of a black screen looks expensive for two seconds and empty after five. Calm is a pause inside a full film, not the whole film.
+
+- **Three layers, always.** Something close to the lens, the subject, and something behind it. Close things can be large, soft and cropped.
+- **A world, not a backdrop.** Give the space a floor, walls, weather, neighbours. Ask what else would be in this place.
+- **Several things alive at once.** One main change, with two or three quieter ones around it: parts turning, light travelling, pieces drifting. They answer the main move; they don't compete with it.
+- **Break the edges.** Let things enter, leave and get cropped. If everything fits neatly inside the frame, the scene feels like a box.
+- **Travel in depth.** Move the camera past and through things, not only towards them. Near objects sliding across far ones is what makes 3D look 3D.
+- **Change the size of the world.** Go from tiny to huge, or from inside to above, at least once every ten seconds.
+- **Detail that rewards a second look.** Screws, labels, reflections, small type that is actually true.
+
+The rule still holds for all of it: secondary things also have to come from something and become something. And the viewer must always know where to look, so keep the accent colour for the thread.
+
+The test: on a contact sheet at two frames a second, cover the subject with your thumb. If most frames are then blank, add to the world. If you can't find the subject, take away.
+
+The starter film is sparse on purpose, so its code is easy to read. Don't take its emptiness as the style.
+
 ## Holding attention honestly
 
 1. **Open a question in three seconds.** Say something true that can't be explained yet.
