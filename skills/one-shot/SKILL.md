@@ -81,7 +81,9 @@ Use one job on a computer with 8 GB of memory or less if it struggles. Long film
 
 Say which caption style you chose and that it can be switched. If the person overrules it, before or after the film is finished, do it without arguing: change only `captions` in `film.js`, take stills of the new lines to check nothing important sits under them, then run `video`, `finish` and `check` again. The voice, sound and animation stay as they are.
 
-Give the person `out/film.mp4`, and say what you could not judge. You can measure sound but not hear it, so ask them to listen once with headphones.
+Give the person `out/film.mp4`. It is the only video to deliver, already at full quality: don't make a second, smaller copy or a separate master, because Instagram and TikTok compress every upload anyway. If it goes to another folder, move it there. Make a lighter version only if the person asks for one.
+
+Then say what you could not judge. You can measure sound but not hear it, so ask them to listen once with headphones.
 
 ## Never
 

@@ -13,7 +13,8 @@ const HELP = `one-shot: coded 3D films with no cuts
          --from 3 --to 6            only part of it (seconds)
          --jobs 2                   browsers working side by side
   words <whisper.json>              word timings from a Whisper JSON file -> words.json
-  finish                            picture + audio/mix.wav -> out/film.mp4
+  finish                            picture + audio/mix.wav -> out/film.mp4 (the only video it leaves;
+                                    run it again after changing the sound, no new render needed)
   check [file]                      cuts, loop, length and loudness of out/film.mp4
 `;
 const [cmd, ...rest] = process.argv.slice(2), args = [], opt = {};
@@ -106,9 +107,11 @@ function words() {
 }
 
 function finish() {
-  const v = out('silent.mp4'), a = path.join(PROJECT, 'audio/mix.wav'), file = out('film.mp4');
+  // one video is kept: the picture is copied, never compressed again, and the silent render goes once it is inside film.mp4
+  const silent = out('silent.mp4'), a = path.join(PROJECT, 'audio/mix.wav'), file = out('film.mp4'), tmp = out('film.tmp.mp4'), v = fs.existsSync(silent) ? silent : file;
   if (!fs.existsSync(v)) die('Render the picture first: video'); if (!fs.existsSync(a)) die('Make the sound first: python3 score.py');
-  run('ffmpeg', ['-v', 'error', '-y', '-i', v, '-i', a, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-movflags', '+faststart', file]); console.log(file);
+  run('ffmpeg', ['-v', 'error', '-y', '-i', v, '-i', a, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-movflags', '+faststart', tmp]);
+  fs.renameSync(tmp, file); fs.rmSync(silent, {force: true}); console.log(file);
 }
 
 function check() {
