@@ -50,6 +50,17 @@ The test: on a contact sheet at two frames a second, cover the subject with your
 
 The starter film is sparse on purpose, so its code is easy to read. Don't take its emptiness as the style.
 
+## Choose, don't decorate
+
+"Make it professional and good" is a wish, not a direction. Left alone with it, you will add curly letters, icons and confetti. Before building, finish this sentence with the person: **if they remember one thing, it's this.** Then make four choices.
+
+- **One highlight.** Mark one word in the whole film: the one that changes the story. In "the client loved it, eventually", that is "eventually", not "loved". The thread does the marking, in the accent colour. A heavy caption line is only size and weight; a box, a colour or a glow is a highlight, and there is one.
+- **Show what happened, not an icon of the word.** For "loved", a floating heart tells the viewer nothing new. The client asking for one tiny change, eleven times, tells the story. Ask: could this picture sit in any other film? Then it is an icon.
+- **Sound where something changes.** Not on every word or every movement.
+- **Nothing, right before the answer.** Stop the music, the effects and the camera for about a second, then let the answer land in the quiet. Do it once. The silence needs a question already open, or it is only a gap.
+
+If the film says something about its own editing ("it highlighted one word"), check the finished film against it, frame by frame.
+
 ## Holding attention honestly
 
 1. **Open a question in three seconds.** Say something true that can't be explained yet.
@@ -65,6 +76,20 @@ The starter film is sparse on purpose, so its code is easy to read. Don't take i
 - Short sentences, spoken words. Read it aloud. If you run out of breath, cut it in two.
 - Nouns you can show. "A phone becomes a door" is a shot list. "Unlock new possibilities" is not.
 - One call to action, near the end, said once. Then the loop.
+
+### Sound like a person
+
+A generated voice sounds human when the sentences were already spoken ones.
+
+- **Write a message to a friend.** Contractions, "look", "yeah", "anyway", a sentence left hanging. One or two of these per idea, not one per line.
+- **Start with the viewer, not the tool.** Why does *yours* look like that? Name a mistake they have really made, in the words they really typed. Tease the habit, never the person, and include yourself.
+- **Don't count out loud.** "First, second, third" tells people when to leave. Let each idea grow out of the last one, through one small story.
+- **Make every joke work by ear.** If it needs the picture to make sense, or the viewer has to decode it, it is a place to swipe away.
+- **Bring a joke back.** Something said early returns near the end and means more.
+- **The punchline is quieter than the line before it,** and its caption never shows before it is spoken.
+- **Leave one question for the viewer to answer.** What people work out themselves, they keep.
+
+With the script, hand over short notes on how to say each line, and suggest a few full takes rather than line by line.
 
 ## Whole script or key moments?
 

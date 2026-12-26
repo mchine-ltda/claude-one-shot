@@ -85,7 +85,7 @@ node ~/.claude/skills/one-shot/engine/cli.mjs finish
 - **Captions** that rise in on the spoken word, from word timings. Claude judges whether your film needs the whole script or only key moments, and you can overrule it, even after it's finished.
 - **A sound toolkit** that writes music and effects from code, ducks them under a voice, and sets the level for social platforms.
 - **A checker** that finds anything that looks like a cut, tests the loop, and measures loudness.
-- **A directing guide**: finding the chain, filling the frame, holding attention honestly, writing the script.
+- **A directing guide**: finding the chain, filling the frame, choosing the one word to highlight, holding attention honestly, writing a script that sounds like a person.
 
 ## Good to know
 

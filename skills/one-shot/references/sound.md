@@ -8,7 +8,7 @@
 - **The thread has a sound.** One `ping`, always the same note family, whenever the accent changes job.
 - **Weight before sparkle.** Big things get a `thump` and a slow `whoosh`; small things get a `tick`. Not every movement needs a sound.
 - **Place the loudest part, not the start.** A `whoosh(d, …, peak=.6)` that should pass the lens at 3.0 s starts at `3.0 - .6 * d`.
-- **Silence is an effect.** Take the music to 0 with `shape` for the strongest line, and bring it back slowly.
+- **Silence is an effect.** Take the music to 0 with `shape` for the strongest line, or for about a second right before an answer the viewer is waiting for, and bring it back slowly. No effects in that second either.
 - **The voice wins.** `s.voice('voice.wav')` ducks the music under it. Keep music and effects lower than feels right.
 
 ## Toolkit

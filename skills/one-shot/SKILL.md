@@ -24,12 +24,13 @@ A film is one function of time. Give it a second, it poses the whole world for t
 
 Read [references/directing.md](references/directing.md). Ask only what you can't work out: what the film is about, who it is for, whether there will be a voice, brand colours, length. Then write, and show the person:
 
+- **The one thing**: what a viewer should remember tomorrow, and the single word in the film that gets highlighted.
 - **The thread**: one small thing the eye can follow from first frame to last (a dot, a light, a line).
 - **The chain**: what becomes what, one line per link. Each link must fit the words spoken over it.
 - **The world**: what surrounds the subject in each link, near and far, and what keeps moving there.
 - **The captions**: whole script or key moments, your call, with the reason in one line (see "Whole script or key moments?" in the directing guide).
 - **The loop**: why the last frame is the first frame.
-- **The script**, if there is a voice, with the open question in the first three seconds.
+- **The script**, if there is a voice, with the open question in the first three seconds, written the way a person talks (see "Sound like a person").
 
 Get a yes before building. Changing a chain on paper takes a minute; changing it in 3D does not.
 
@@ -90,5 +91,6 @@ Then say what you could not judge. You can measure sound but not hear it, so ask
 - Cut, crossfade, or fade to black between ideas.
 - `Math.random()`, `Date.now()`, or anything that remembers the previous frame. Use `rnd(i)` and `t`.
 - Claim in the video something that isn't true of it. "Nothing here was filmed" only works if nothing was.
+- Highlight more than one word, or illustrate a word with its icon. Show what happened.
 - Copy another creator's film. Learn the pacing, invent the objects.
 - Publish or post the result. That is the person's decision.
